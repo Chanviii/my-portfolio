@@ -1,0 +1,11 @@
+.contact-section {
+    text-align: center;
+    padding: 40px 0;
+  }
+  
+  .contact-links a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: #007bff;
+    font-weight: bold;
+  }
